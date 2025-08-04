@@ -7,7 +7,7 @@ def str2bool(s):
 
 def get_parser():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--gpu", type=int, help="Indexes of gpu to run program on", default=1)
+    parser.add_argument("--gpu", type=int, help="Indexe of gpu to run program on", default=1)
     parser.add_argument("--dataset", type=str, help="Name of Dataset", default='Cora', choices=["Cora","CiteSeer","PubMed","Photo","Computers","wikics", "cs", "physics", "OGBN-Arxiv","OGBN-Products","MixHopSynthetic"])
     parser.add_argument("--mask_type", type=str, help="Type of missing feature mask", default="structural", choices=["uniform", "structural"])
     parser.add_argument("--missing_rate", type=float, help="Rate of node features missing", default=0.9999)
@@ -38,5 +38,3 @@ def get_parser():
     parser.add_argument("--homophily", type=float, help="Level of homophily for synthetic datasets", default=None)
 
     return parser
-
-# python main.py --missing_rate 0.0 --gpu 0

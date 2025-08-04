@@ -2,10 +2,6 @@ import numpy as np
 import torch
 import pickle
 from scipy import sparse
-"""
-Copyright 2020 Twitter, Inc.
-SPDX-License-Identifier: Apache-2.0
-"""
 import os
 import math
 import numpy as np

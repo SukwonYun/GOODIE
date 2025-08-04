@@ -61,7 +61,7 @@ def main():
 
     t_total = time.time()
     embedder.training()
-    print("Optimization Finished!")
+    print("Training Finished!")
     print("Total time elapsed: {:.4f}s".format(time.time() - t_total))
 
 if __name__ == '__main__':
